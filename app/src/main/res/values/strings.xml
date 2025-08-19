@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SmartTest</string>
+    <string name="scan_qr_barcode">Scan QR/Barcode</string>
+</resources>
