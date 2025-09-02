@@ -31,6 +31,7 @@ class CepLookupActivity : ComponentActivity() {
         searchButton = findViewById(R.id.searchButton)
 
         recyclerView.layoutManager = LinearLayoutManager(this)
+
         recyclerView.adapter = AddressAdapter(addressList) { address ->
             removeAddress(address)
         }

@@ -5,6 +5,6 @@ import retrofit2.http.GET
 import retrofit2.http.Path
 
 interface ApiService {
-    @GET("{cep}/json/")
+    @GET("buscarCEP/{cep}/json/")
     fun getAddress(@Path("cep") cep: String): Call<AddressResponse>
 }

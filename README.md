@@ -12,7 +12,7 @@ Para realizar o teste, o candidato deve possuir:
 - Desenvolvimento Android com **Kotlin**
 - Utilização do **Android Studio**
 - Princípios de arquitetura Android (**MVVM**, **MVP** ou similar)
-- Consumo de **APIs REST** (**Retrofit**, **OkHttp** ou similar)
+- Consumo de **APIs REST** (**Retrofit** e **OkHttp**)
 - Manipulação de **layouts e componentes visuais** (XML e Views)
 - **Tratamento de erros** e **boas práticas de código**
 - **Git** e **GitHub** para versionamento de código
@@ -20,7 +20,7 @@ Para realizar o teste, o candidato deve possuir:
 ### Software necessário
 - **Android Studio** (versão recomendada: **última estável**)
 - **JDK** (Java Development Kit, **versão 8 ou superior**)
-- **Emulador Android** configurado **ou** dispositivo físico para testes
+- dispositivo físico para testes
 
 ---
 
